@@ -38,7 +38,8 @@
 ```text
 .
 ├── SKILL.md     # 技能核心规则、提示词结构与执行流程
-└── README.md    # 仓库说明文档
+├── README.md    # 仓库说明文档
+└── LICENSE      # MIT 开源许可证
 ```
 
 ## License
